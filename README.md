@@ -27,7 +27,7 @@ Prerendered pages are served from the Workers static assets
 `headers()`, `cookies()` or `force-dynamic` on public routes, they make the
 page render inside the Worker on every request again. After a deploy check
 that `curl -sI https://www.elfixmobile.at/de` shows `x-nextjs-cache: HIT`.
-Last deployed version: 1e720e2c (2026-11-30). Google reviews: src/data/google-reviews.ts, update by hand together with SITE.rating.
+Last deployed version: e39f8f00 (2026-11-30, Next 16.4.6). Google reviews: src/data/google-reviews.ts, update by hand together with SITE.rating.
 
 The Worker reads two pieces of remote state:
 
