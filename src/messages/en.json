@@ -17,8 +17,8 @@
     "subline": "Display from €30. Battery from €20. Water damage from €69. Fixed price before we open the device.",
     "cta_primary": "Get a quote",
     "cta_secondary": "Book a time",
-    "trust_rating": "4.4 out of 5",
-    "trust_reviews": "294 Google reviews",
+    "trust_rating": "4.5 out of 5",
+    "trust_reviews": "359 Google reviews",
     "trust_express": "30-minute express",
     "trust_warranty": "12-month warranty",
     "trust_open": "Open Mon–Sat"
@@ -90,23 +90,7 @@
   "reviews": {
     "eyebrow": "REVIEWS",
     "headline": "What our customers say.",
-    "sub": "4.4 out of 5 stars from 294 real Google reviews.",
-    "review_1": "Display replaced in 25 minutes, friendly team, transparent pricing. Highly recommend.",
-    "review_1_name": "Alexandra K.",
-    "review_2": "Battery swapped while I went for a coffee. Works like day one.",
-    "review_2_name": "Markus W.",
-    "review_3": "My iPhone was dead after water damage. They brought it back to life.",
-    "review_3_name": "Sema Y.",
-    "review_4": "Fair prices, no nonsense. Finally a repair shop in Aspern you can trust.",
-    "review_4_name": "Florian G.",
-    "review_5": "Hot fix when my Samsung went dead. Patient, explained everything in English. Top.",
-    "review_5_name": "Daniel B.",
-    "review_6": "Thank you very much, fixed my iPhone fast and at a fair price. Very happy.",
-    "review_6_name": "Vladimir T.",
-    "review_7": "Genuine parts, real warranty, honest pricing. Recommend.",
-    "review_7_name": "Mehmet O.",
-    "review_8": "iPad display replaced within 24 hours, perfect lamination, no dust underneath.",
-    "review_8_name": "Bianca S."
+    "sub": "4.5 out of 5 stars from 359 real Google reviews."
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -299,7 +283,7 @@
     "trust_warranty": "12-month warranty",
     "trust_express": "Express in 30 minutes",
     "trust_parts": "Original or premium refurbished parts",
-    "trust_rating": "4.4 / 5 • 294 reviews",
+    "trust_rating": "4.5 / 5 • 359 reviews",
     "table_eyebrow": "Pricing",
     "table_headline": "{brand} repair prices at a glance",
     "table_sub": "{count} models, fixed prices in {currency} – part and labour included.",
@@ -337,7 +321,7 @@
     },
     "meta": {
       "title": "{brand} Repair Vienna | Express 30 min",
-      "description": "Express {brand} repair in Vienna 1220 Aspern. {count}+ models, 12-month warranty, original or premium refurbished parts. 4.4/5 (294 reviews)."
+      "description": "Express {brand} repair in Vienna 1220 Aspern. {count}+ models, 12-month warranty, original or premium refurbished parts. 4.5/5 (359 reviews)."
     }
   },
   "services_page": {
@@ -345,7 +329,7 @@
       "eyebrow": "REPAIR SERVICE VIENNA",
       "trust_express": "Express in {minutes} minutes",
       "trust_warranty": "12-month warranty",
-      "trust_rating": "4.4 / 5 • 294 reviews",
+      "trust_rating": "4.5 / 5 • 359 reviews",
       "trust_price": "Fixed prices from {from} €",
       "included_eyebrow": "What's included",
       "process_eyebrow": "How it works",
@@ -870,7 +854,7 @@
     "trust_warranty": "12-month warranty",
     "trust_express": "Express from 30 minutes",
     "trust_walkin": "Walk-in or pickup",
-    "trust_rating": "4.4 / 5 • 294 reviews",
+    "trust_rating": "4.5 / 5 • 359 reviews",
     "prices_eyebrow": "{model} fixed prices",
     "prices_headline": "All {model} repairs.",
     "prices_sub": "{repair_count} different repairs on the shelf – part, labour and 12-month warranty included.",
@@ -903,7 +887,7 @@
       "a": "Free pickup and return for repairs from € 70 within Vienna and Lower Austria. Otherwise walk-in (Maria-Tusch-Strasse 17/1, 1220 Vienna) or insured mail."
     },
     "meta_title": "{model} Repair Vienna | Fixed price 30 min",
-    "meta_description": "{model} repair in Vienna 1220 Aspern: display, battery, charging port and more. Fixed prices upfront, 12-month warranty, 30-min express. 4.4/5 (294 reviews).",
+    "meta_description": "{model} repair in Vienna 1220 Aspern: display, battery, charging port and more. Fixed prices upfront, 12-month warranty, 30-min express. 4.5/5 (359 reviews).",
     "siblings_headline": "Repair other {brand} models"
   },
   "geo_page": {
@@ -985,7 +969,7 @@
     "h1": "We're the EL Fix Mobile team.",
     "intro": "Family-run shop in Vienna Aspern. Since 2019 we've been repairing phones, tablets and laptops — with original refurbished parts or premium aftermarket, 12-month warranty, honest fixed prices.",
     "section_story_title": "How it started.",
-    "section_story_body": "We opened EL Fix Mobile in Maria-Tusch-Strasse in 2019 because we were frustrated that phone repair in Vienna was either expensive and slow, or cheap but without real warranty. Today we have 294 genuine Google reviews at 4.4 stars and earn the trust of customers across Lower Austria.",
+    "section_story_body": "We opened EL Fix Mobile in Maria-Tusch-Strasse in 2019 because we were frustrated that phone repair in Vienna was either expensive and slow, or cheap but without real warranty. Today we have 359 genuine Google reviews at 4.5 stars and earn the trust of customers across Lower Austria.",
     "section_team_title": "The team.",
     "section_team_body": "Three technicians with deep experience in smartphone and laptop repair. We work on mainboards under microscope, use Cellebrite-grade tools for data recovery, and put our team through regular training.",
     "section_values_title": "What matters to us.",
@@ -998,7 +982,7 @@
     "values_4_title": "No hidden fees",
     "values_4_body": "Part, labour, tax — all in the fixed price. Free pickup from € 70 repair value.",
     "meta_title": "About us: our workshop in Seestadt Aspern",
-    "meta_description": "Who is EL Fix Mobile? Family-run shop in Vienna 1220 Aspern since 2019, 294 Google reviews, 12-month warranty, honest fixed prices.",
+    "meta_description": "Who is EL Fix Mobile? Family-run shop in Vienna 1220 Aspern since 2019, 359 Google reviews, 12-month warranty, honest fixed prices.",
     "owner_eyebrow": "OWNER",
     "owner_title": "Natalja Rahimova has run EL Fix Mobile since 2019.",
     "owner_body": "Natalja Rahimova opened the shop on Maria-Tusch-Strasse in Seestadt Aspern in 2019 with a clear standard: manufacturer-level repairs, honest fixed prices and speed that earns the word express. Behind it today is a seasoned workshop team with an ESD-protected bench, microscope soldering and tested parts.",
@@ -1009,7 +993,7 @@
     "cred_2_title": "Samsung certified repair partner",
     "cred_2_body": "Certified by Samsung: Galaxy repairs with service-pack displays and manufacturer-compliant procedures, including Knox security.",
     "stat_founded": "founded",
-    "stat_reviews": "294 Google reviews",
+    "stat_reviews": "359 Google reviews",
     "stat_models": "models with fixed prices",
     "stat_express": "express repair",
     "team_eyebrow": "THE TEAM",
@@ -1019,19 +1003,13 @@
   },
   "bewertungen": {
     "eyebrow": "REVIEWS",
-    "h1": "4.4 stars, 294 reviews.",
-    "intro": "What our customers say in their own words. Reviews from Google Maps and our web platform — we don't filter.",
-    "rating_value": "4.4",
-    "rating_count": "294 reviews",
-    "review_1": "iPhone 14 display swap in 25 minutes, price matches the online calculator, no hassle, friendly team.",
-    "review_2": "Galaxy S22 battery swap — still perfect capacity after 6 months, clear recommendation.",
-    "review_3": "MacBook Pro water damage — others would have given up. They saved the logic board, all data intact.",
-    "review_4": "Fast, honest, fair. Finally a phone shop you can trust.",
-    "review_5": "iPad display broken, repaired in 90 min while I waited in the café across the street.",
-    "review_6": "Data recovery from a dead Samsung — all photos and WhatsApp saved. Another shop had told me it was gone.",
-    "google_cta": "See all 294 reviews on Google",
-    "meta_title": "Reviews: 4.4 of 5 across 294 Google reviews",
-    "meta_description": "What customers say about EL Fix Mobile: 4.4 stars from 294 Google reviews. Real reviews from Vienna 1220 Aspern Seestadt."
+    "h1": "4.5 stars, 359 reviews.",
+    "intro": "A selection of recent Google reviews, quoted word for word and in the language they were written in. All reviews, including the critical ones, are on Google.",
+    "rating_value": "4.5",
+    "rating_count": "359 reviews",
+    "google_cta": "See all 359 reviews on Google",
+    "meta_title": "Reviews: 4.5 of 5 across 359 Google reviews",
+    "meta_description": "What customers say about EL Fix Mobile: 4.5 stars from 359 Google reviews. Real reviews from Vienna 1220 Aspern Seestadt."
   },
   "more_services": {
     "eyebrow": "BEYOND REPAIR",

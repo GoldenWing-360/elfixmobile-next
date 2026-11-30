@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { Star } from "lucide-react";
 import type { ReviewsResponse } from "@/lib/reviews-types";
+import { GOOGLE_REVIEWS } from "@/data/google-reviews";
 
 type Review = { text: string; name: string; date: string };
 
@@ -30,16 +31,12 @@ export function Reviews() {
     return () => controller.abort();
   }, []);
 
-  const staticReviews: Review[] = [
-    { text: t("review_1"), name: t("review_1_name"), date: "2026-03-12" },
-    { text: t("review_2"), name: t("review_2_name"), date: "2026-02-28" },
-    { text: t("review_3"), name: t("review_3_name"), date: "2026-02-14" },
-    { text: t("review_4"), name: t("review_4_name"), date: "2026-01-30" },
-    { text: t("review_5"), name: t("review_5_name"), date: "2026-01-19" },
-    { text: t("review_6"), name: t("review_6_name"), date: "2026-01-04" },
-    { text: t("review_7"), name: t("review_7_name"), date: "2025-12-21" },
-    { text: t("review_8"), name: t("review_8_name"), date: "2025-12-08" },
-  ];
+  // Echte Google-Bewertungen (Stand siehe src/data/google-reviews.ts).
+  const staticReviews: Review[] = GOOGLE_REVIEWS.map(({ text, name, date }) => ({
+    text,
+    name,
+    date,
+  }));
 
   const reviews: Review[] =
     live && live.reviews.length > 0

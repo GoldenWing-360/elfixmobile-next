@@ -27,8 +27,8 @@ export const SITE = {
     longitude: 16.5015548,
   },
   rating: {
-    value: 4.4,
-    count: 294,
+    value: 4.5,
+    count: 359,
     best: 5,
   },
   // Sonntag geschlossen (User-Ansage 2026-07-28) — nur Mo–Sa.

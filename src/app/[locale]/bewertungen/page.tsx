@@ -3,6 +3,7 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import { SITE, alternateLanguagesFor } from "@/lib/seo";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Star } from "lucide-react";
+import { GOOGLE_REVIEWS } from "@/data/google-reviews";
 
 export async function generateMetadata({
   params,
@@ -29,8 +30,6 @@ export async function generateMetadata({
   };
 }
 
-const REVIEW_KEYS = ["1", "2", "3", "4", "5", "6"] as const;
-
 export default async function BewertungenPage({
   params,
 }: {
@@ -40,12 +39,11 @@ export default async function BewertungenPage({
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "bewertungen" });
 
-  // No per-review Schema here: the testimonials are paraphrased Google
-  // reviews without real author names, and Google's review-snippet
-  // policy forbids marking up reviews that aren't verifiably attributed
-  // ("Kunde 1" placeholder authors risk a manual action). The verified
-  // AggregateRating (4.4/294 from the Google Business Profile) is the
-  // honest machine-readable signal and references the LocalBusiness.
+  // No per-review Schema here: these are first-party Google reviews shown
+  // on the business's own site, and Google treats self-serving review
+  // markup for a LocalBusiness as ineligible (risk of a manual action).
+  // The AggregateRating from the Google Business Profile (SITE.rating)
+  // on the LocalBusiness node is the machine-readable signal.
   const url = `${SITE.url}/${locale}/bewertungen`;
   const reviewsJsonLd = {
     "@context": "https://schema.org",
@@ -110,18 +108,25 @@ export default async function BewertungenPage({
         </p>
 
         <ul className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-2">
-          {REVIEW_KEYS.map((k) => (
+          {GOOGLE_REVIEWS.map((r) => (
             <li
-              key={k}
-              className="rounded-3xl border border-black/[0.06] bg-white p-7"
+              key={r.name}
+              className="flex flex-col rounded-3xl border border-black/[0.06] bg-white p-7"
             >
-              <div className="flex gap-0.5 text-[var(--color-success)]">
+              <div className="flex gap-0.5 text-[var(--color-success)]" role="img" aria-label="5 / 5">
                 {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="h-3.5 w-3.5" fill="currentColor" />
+                  <Star key={i} className="h-3.5 w-3.5" fill="currentColor" aria-hidden />
                 ))}
               </div>
               <p className="mt-4 text-[16px] leading-[1.55] text-[#1d1d1f]">
-                &ldquo;{t(`review_${k}`)}&rdquo;
+                &ldquo;{r.text}&rdquo;
+              </p>
+              <p className="mt-auto pt-5 text-[14px] text-[#525257]">
+                <span className="font-medium text-[#1d1d1f]">{r.name}</span>
+                {" · Google · "}
+                <time dateTime={r.date}>
+                  {new Date(r.date).toLocaleDateString(locale, { month: "long", year: "numeric" })}
+                </time>
               </p>
             </li>
           ))}
@@ -129,7 +134,7 @@ export default async function BewertungenPage({
 
         <div className="mt-12">
           <a
-            href="https://www.google.com/maps/place/?q=Maria-Tusch-Stra%C3%9Fe+17%2F1+1220+Wien"
+            href="https://www.google.com/maps?cid=17176214872290834259"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-[var(--color-text-dark)] px-6 py-3.5 text-[15px] font-medium text-white transition-colors hover:bg-black"

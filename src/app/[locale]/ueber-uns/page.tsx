@@ -77,7 +77,7 @@ export default async function UeberUnsPage({
   ];
   const stats = [
     { value: "2019", label: t("stat_founded") },
-    { value: "4,4 / 5", label: t("stat_reviews") },
+    { value: "4,5 / 5", label: t("stat_reviews") },
     { value: "219+", label: t("stat_models") },
     { value: "30 Min", label: t("stat_express") },
   ];

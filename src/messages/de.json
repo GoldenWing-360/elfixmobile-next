@@ -17,8 +17,8 @@
     "subline": "Display ab €30. Akku ab €20. Wasserschaden ab €69. Festpreis vor der Reparatur.",
     "cta_primary": "Preis berechnen",
     "cta_secondary": "Termin buchen",
-    "trust_rating": "4,4 von 5",
-    "trust_reviews": "294 Google-Bewertungen",
+    "trust_rating": "4,5 von 5",
+    "trust_reviews": "359 Google-Bewertungen",
     "trust_express": "Express in 30 Min",
     "trust_warranty": "12 Monate Garantie",
     "trust_open": "Mo–Sa offen"
@@ -90,23 +90,7 @@
   "reviews": {
     "eyebrow": "BEWERTUNGEN",
     "headline": "Was unsere Kundinnen und Kunden sagen.",
-    "sub": "4,4 von 5 Sternen aus 294 echten Google-Bewertungen.",
-    "review_1": "Display in 25 Minuten getauscht, freundliches Team, transparenter Festpreis. Sehr zu empfehlen.",
-    "review_1_name": "Alexandra K.",
-    "review_2": "Akku gewechselt während ich kurz Kaffee trinken war. Funktioniert wieder wie am ersten Tag.",
-    "review_2_name": "Markus W.",
-    "review_3": "Mein iPhone war nach einem Wasserschaden tot. Hier haben sie es wieder zum Leben erweckt.",
-    "review_3_name": "Sema Y.",
-    "review_4": "Faire Preise, kein Schmäh. Endlich ein Reparatur-Shop in Aspern, dem man vertrauen kann.",
-    "review_4_name": "Florian G.",
-    "review_5": "Hot fix when my Samsung went dead. They were patient, explained everything in English. Top.",
-    "review_5_name": "Daniel B.",
-    "review_6": "Cпасибо большое, починили iPhone быстро и по адекватной цене. Очень доволен.",
-    "review_6_name": "Vladimir T.",
-    "review_7": "Yedek parça orijinal, garanti gerçek, fiyat dürüst. Tavsiye ederim.",
-    "review_7_name": "Mehmet O.",
-    "review_8": "iPad-Display nach 24 Stunden Lieferzeit getauscht, perfekt verklebt, kein Staub drunter.",
-    "review_8_name": "Bianca S."
+    "sub": "4,5 von 5 Sternen aus 359 echten Google-Bewertungen."
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -299,7 +283,7 @@
     "trust_warranty": "12 Monate Garantie",
     "trust_express": "Express in 30 Minuten",
     "trust_parts": "Originalteile oder Premium-Refurbished",
-    "trust_rating": "4,4 / 5 • 294 Bewertungen",
+    "trust_rating": "4,5 / 5 • 359 Bewertungen",
     "table_eyebrow": "Preise",
     "table_headline": "{brand}-Preise auf einen Blick",
     "table_sub": "{count} Modelle, Festpreise in {currency} – inklusive Ersatzteil und Einbau.",
@@ -337,7 +321,7 @@
     },
     "meta": {
       "title": "{brand} Reparatur Wien | Express 30 Min",
-      "description": "Express {brand}-Reparatur in Wien 1220 Aspern. {count}+ Modelle, 12 Monate Garantie, Original- oder Premium-Refurbished-Teile. 4,4/5 (294 Bewertungen)."
+      "description": "Express {brand}-Reparatur in Wien 1220 Aspern. {count}+ Modelle, 12 Monate Garantie, Original- oder Premium-Refurbished-Teile. 4,5/5 (359 Bewertungen)."
     }
   },
   "services_page": {
@@ -345,7 +329,7 @@
       "eyebrow": "REPARATUR-SERVICE WIEN",
       "trust_express": "Express in {minutes} Minuten",
       "trust_warranty": "12 Monate Garantie",
-      "trust_rating": "4,4 / 5 • 294 Bewertungen",
+      "trust_rating": "4,5 / 5 • 359 Bewertungen",
       "trust_price": "Festpreise ab {from} €",
       "included_eyebrow": "Was du bekommst",
       "process_eyebrow": "Ablauf",
@@ -870,7 +854,7 @@
     "trust_warranty": "12 Monate Garantie",
     "trust_express": "Express ab 30 Minuten",
     "trust_walkin": "Walk-in oder Abholung",
-    "trust_rating": "4,4 / 5 • 294 Bewertungen",
+    "trust_rating": "4,5 / 5 • 359 Bewertungen",
     "prices_eyebrow": "Festpreise {model}",
     "prices_headline": "Alle {model}-Reparaturen.",
     "prices_sub": "{repair_count} verschiedene Reparaturen auf Lager, inklusive Ersatzteil, Einbau und 12 Monate Garantie.",
@@ -903,7 +887,7 @@
       "a": "Ab € 70 Reparaturwert gratis in Wien und Niederösterreich-Umland. Sonst Walk-in (Maria-Tusch-Strasse 17/1, 1220 Wien) oder versicherter Postversand."
     },
     "meta_title": "{model} Reparatur Wien | Festpreis ab 30 Min",
-    "meta_description": "{model}-Reparatur in Wien 1220 Aspern: Display, Akku, Ladebuchse und mehr. Festpreise vorab, 12 Monate Garantie, Express in 30 Minuten. 4,4/5 (294 Bewertungen).",
+    "meta_description": "{model}-Reparatur in Wien 1220 Aspern: Display, Akku, Ladebuchse und mehr. Festpreise vorab, 12 Monate Garantie, Express in 30 Minuten. 4,5/5 (359 Bewertungen).",
     "siblings_headline": "Andere {brand} Modelle reparieren"
   },
   "geo_page": {
@@ -985,7 +969,7 @@
     "h1": "Wir sind das EL Fix Mobile Team.",
     "intro": "Familienbetrieb in Wien Aspern. Seit 2019 reparieren wir Handys, Tablets und Notebooks – mit Original-Refurbished-Teilen oder Premium-Nachbau, 12 Monaten Garantie und ehrlichen Festpreisen.",
     "section_story_title": "Wie alles begann.",
-    "section_story_body": "Wir haben EL Fix Mobile 2019 in der Maria-Tusch-Straße aufgemacht, weil wir genervt davon waren, dass Handy-Reparatur in Wien entweder teuer und langsam ist, oder zwar billig, aber ohne echte Garantie. Heute haben wir 294 echte Google-Bewertungen mit 4,4 Sternen und das Vertrauen von Kunden aus ganz Niederösterreich.",
+    "section_story_body": "Wir haben EL Fix Mobile 2019 in der Maria-Tusch-Straße aufgemacht, weil wir genervt davon waren, dass Handy-Reparatur in Wien entweder teuer und langsam ist, oder zwar billig, aber ohne echte Garantie. Heute haben wir 359 echte Google-Bewertungen mit 4,5 Sternen und das Vertrauen von Kunden aus ganz Niederösterreich.",
     "section_team_title": "Das Team.",
     "section_team_body": "Drei Techniker mit langjähriger Erfahrung in Smartphone- und Notebook-Reparatur. Wir arbeiten an Mainboards mit Mikroskop, nutzen Cellebrite-äquivalentes Werkzeug für Datenrettung und schicken regelmäßig Mitarbeiter auf Weiterbildungen.",
     "section_values_title": "Was uns wichtig ist.",
@@ -998,7 +982,7 @@
     "values_4_title": "Keine versteckten Aufpreise",
     "values_4_body": "Ersatzteil, Einbau, Steuer – alles im Festpreis. Gratis-Abholung ab € 70 Reparaturwert.",
     "meta_title": "Über uns: Werkstatt in der Seestadt Aspern",
-    "meta_description": "Wer ist EL Fix Mobile? Familienbetrieb in Wien 1220 Aspern, seit 2019, 294 Google-Bewertungen, 12 Monate Garantie, ehrliche Festpreise.",
+    "meta_description": "Wer ist EL Fix Mobile? Familienbetrieb in Wien 1220 Aspern, seit 2019, 359 Google-Bewertungen, 12 Monate Garantie, ehrliche Festpreise.",
     "owner_eyebrow": "INHABERIN",
     "owner_title": "Natalja Rahimova führt EL Fix Mobile seit 2019.",
     "owner_body": "2019 hat Natalja Rahimova den Laden in der Maria-Tusch-Straße in der Seestadt Aspern eröffnet – mit einem klaren Anspruch: Reparaturen auf Hersteller-Niveau, ehrliche Festpreise und Tempo, das den Namen Express verdient. Heute steht dahinter ein eingespieltes Werkstatt-Team mit ESD-geschütztem Arbeitsplatz, Mikroskop-Löttechnik und geprüften Ersatzteilen.",
@@ -1009,7 +993,7 @@
     "cred_2_title": "Samsung zertifizierter Reparaturpartner",
     "cred_2_body": "Von Samsung zertifiziert: Galaxy-Reparaturen mit Service-Pack-Displays und herstellerkonformen Verfahren – inklusive Knox-Sicherheit.",
     "stat_founded": "gegründet",
-    "stat_reviews": "294 Google-Bewertungen",
+    "stat_reviews": "359 Google-Bewertungen",
     "stat_models": "Modelle mit Festpreis",
     "stat_express": "Express-Reparatur",
     "team_eyebrow": "DAS TEAM",
@@ -1019,19 +1003,13 @@
   },
   "bewertungen": {
     "eyebrow": "BEWERTUNGEN",
-    "h1": "4,4 Sterne, 294 Bewertungen.",
-    "intro": "Was unsere Kunden über uns sagen, in ihren eigenen Worten. Bewertungen aus Google Maps und unserer Web-Plattform – wir filtern nichts.",
-    "rating_value": "4,4",
-    "rating_count": "294 Bewertungen",
-    "review_1": "iPhone 14 Display in 25 Minuten getauscht, Preis stimmt mit dem Online-Rechner überein, kein Stress, freundliches Team.",
-    "review_2": "Akku-Tausch beim Galaxy S22 – auch nach 6 Monaten noch perfekte Kapazität, klare Empfehlung.",
-    "review_3": "MacBook Pro Wasserschaden – andere hätten den Schrott aufgegeben. Hier haben sie das Logic-Board gerettet, Daten sind alle da.",
-    "review_4": "Schnell, ehrlich, fair. Endlich ein Handy-Shop, dem man vertrauen kann.",
-    "review_5": "iPad-Display gebrochen, in 90 Min repariert während ich im Café gegenüber gewartet habe.",
-    "review_6": "Datenrettung von kaputtem Samsung – alle Fotos und WhatsApp gerettet, nach Jahren bei einem anderen Shop dachte ich, sie sind weg.",
-    "google_cta": "Alle 294 Bewertungen auf Google ansehen",
-    "meta_title": "Bewertungen: 4,4 von 5 bei 294 Google-Rezensionen",
-    "meta_description": "Was unsere Kunden über EL Fix Mobile sagen: 4,4 Sterne aus 294 Google-Bewertungen. Echte Reviews aus Wien 1220 Aspern Seestadt."
+    "h1": "4,5 Sterne, 359 Bewertungen.",
+    "intro": "Eine Auswahl aktueller Google-Bewertungen, im Originalwortlaut und in der Sprache, in der sie geschrieben wurden. Alle Bewertungen, auch die kritischen, finden Sie direkt auf Google.",
+    "rating_value": "4,5",
+    "rating_count": "359 Bewertungen",
+    "google_cta": "Alle 359 Bewertungen auf Google ansehen",
+    "meta_title": "Bewertungen: 4,5 von 5 bei 359 Google-Rezensionen",
+    "meta_description": "Was unsere Kunden über EL Fix Mobile sagen: 4,5 Sterne aus 359 Google-Bewertungen. Echte Reviews aus Wien 1220 Aspern Seestadt."
   },
   "more_services": {
     "eyebrow": "MEHR ALS REPARATUR",

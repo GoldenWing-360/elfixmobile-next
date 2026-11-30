@@ -180,7 +180,7 @@ export default async function BlogArticlePage({
             <p className="mt-1">
               Apple Authorized Service Provider · Samsung zertifizierter
               Reparaturpartner. Seit 2019
-              in der Seestadt Aspern, über 294 Google-Bewertungen.
+              in der Seestadt Aspern, über 359 Google-Bewertungen.
             </p>
           </div>
         </aside>
